@@ -1,0 +1,8 @@
+# Checked Dec 2026. Pin exact versions once your app works.
+pydantic-ai-slim[anthropic,openai,mcp]>=2.80
+fastapi>=0.160
+uvicorn>=0.30
+mcp>=2.3
+langfuse>=5.0
+httpx
+pytest
